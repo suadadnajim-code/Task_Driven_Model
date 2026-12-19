@@ -1,0 +1,13 @@
+task,task_id,experiment,parameters,parameters_m,trainable_parameters,trainable_parameters_m,wavelet_type,branch_mode,fusion_type,use_alignment,use_band_refinement,use_full_res_refinement,use_task_conditioning,use_sr_head
+Deblurring,2,A1,6637724,6.637724,6637724,6.637724,haar,cnn,none,False,False,False,False,False
+Deblurring,2,A2,3341468,3.341468,3341468,3.341468,haar,mamba,none,False,False,False,False,False
+Deblurring,2,A3,8984924,8.984924,8984924,8.984924,haar,dual,average,False,False,False,False,False
+Deblurring,2,A4,10644572,10.644572,10644572,10.644572,haar,dual,gated,False,False,False,False,False
+Deblurring,2,A5,12563336,12.563336,12563336,12.563336,ghm,dual,gated,False,False,False,False,False
+Deblurring,2,A6,14702602,14.702602,14702602,14.702602,ghm,dual,gated,True,False,False,False,False
+Deblurring,2,A7,13166025,13.166025,13166025,13.166025,ghm,dual,gated,False,True,False,False,False
+Deblurring,2,A8,12683914,12.683914,12683914,12.683914,ghm,dual,gated,False,False,True,False,False
+Deblurring,2,A9,13286603,13.286603,13286603,13.286603,ghm,dual,gated,False,True,True,False,False
+Deblurring,2,A10,15425869,15.425869,15425869,15.425869,ghm,dual,gated,True,True,True,False,False
+Deblurring,2,A11,15429269,15.429269,15429269,15.429269,ghm,dual,gated,True,True,True,True,False
+Deblurring,2,Proposed-123,15429269,15.429269,15429269,15.429269,ghm,dual,gated,True,True,True,True,False

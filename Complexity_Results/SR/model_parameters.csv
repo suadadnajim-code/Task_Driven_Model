@@ -1,0 +1,13 @@
+task,task_id,experiment,parameters,parameters_m,trainable_parameters,trainable_parameters_m,wavelet_type,branch_mode,fusion_type,use_alignment,use_band_refinement,use_full_res_refinement,use_task_conditioning,use_sr_head
+SR,0,Proposed-123,16036275,16.036275,16036275,16.036275,ghm,dual,gated,True,False,False,True,True
+SR,0,A1,7971397,7.971397,7971397,7.971397,haar,cnn,none,False,False,False,True,True
+SR,0,A2,4675141,4.675141,4675141,4.675141,haar,mamba,none,False,False,False,True,True
+SR,0,A3,10318597,10.318597,10318597,10.318597,haar,dual,average,False,False,False,True,True
+SR,0,A5,14006919,14.006919,14006919,14.006919,haar,dual,gated,True,False,False,True,True
+SR,0,A6,13897009,13.897009,13897009,13.897009,ghm,dual,gated,False,False,False,True,True
+SR,0,A7,16638964,16.638964,16638964,16.638964,ghm,dual,gated,True,True,False,True,True
+SR,0,A8,16156853,16.156853,16156853,16.156853,ghm,dual,gated,True,False,True,True,True
+SR,0,A10,16032875,16.032875,16032875,16.032875,ghm,dual,gated,True,False,False,False,True
+SR,0,A9,16759542,16.759542,16759542,16.759542,ghm,dual,gated,True,True,True,True,True
+SR,0,A11,16036275,16.036275,16036275,16.036275,ghm,dual,gated,True,False,False,True,True
+SR,0,A4,11978245,11.978245,11978245,11.978245,haar,dual,gated,False,False,False,True,True

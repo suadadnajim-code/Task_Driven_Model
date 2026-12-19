@@ -1,0 +1,29 @@
+
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# Deep learning
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+
+# Numerical and image processing
+numpy==1.26.4
+opencv-python==4.8.1.78
+pandas==1.5.3
+
+# Network components
+mamba-ssm==2.3.2.post1
+causal-conv1d==1.6.2.post1
+einops==0.7.0
+pytorch-msssim==1.0.0
+
+# Evaluation metrics
+basicsr==1.3.4.9
+lpips==0.1.4
+DISTS-pytorch==0.1
+
+# Utilities
+tqdm==4.66.1
+matplotlib==3.7.3
+openpyxl==3.1.5
+ipython==8.12.3
+ipykernel==7.2.0

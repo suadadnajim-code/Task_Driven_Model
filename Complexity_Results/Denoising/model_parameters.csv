@@ -1,0 +1,17 @@
+task,task_id,experiment,parameters,parameters_m,trainable_parameters,trainable_parameters_m,wavelet_type,branch_mode,fusion_type,use_alignment,use_band_refinement,use_full_res_refinement,use_task_conditioning,use_sr_head
+Denoising,1,Proposed-123,11422421,11.422421,11422421,11.422421,ghm,cnn,none,True,True,True,True,False
+Denoising,1,A1,6637724,6.637724,6637724,6.637724,haar,cnn,none,False,False,False,False,False
+Denoising,1,A2,3341468,3.341468,3341468,3.341468,haar,mamba,none,False,False,False,False,False
+Denoising,1,A3,8984924,8.984924,8984924,8.984924,haar,dual,average,False,False,False,False,False
+Denoising,1,A5,8556488,8.556488,8556488,8.556488,ghm,cnn,none,False,False,False,False,False
+Denoising,1,A6,5260232,5.260232,5260232,5.260232,ghm,mamba,none,False,False,False,False,False
+Denoising,1,A7,12563336,12.563336,12563336,12.563336,ghm,dual,gated,False,False,False,False,False
+Denoising,1,A8,10903688,10.903688,10903688,10.903688,ghm,dual,average,False,False,False,False,False
+Denoising,1,A9,10695754,10.695754,10695754,10.695754,ghm,cnn,none,True,False,False,False,False
+Denoising,1,A10,9159177,9.159177,9159177,9.159177,ghm,cnn,none,False,True,False,False,False
+Denoising,1,A11,8677066,8.677066,8677066,8.677066,ghm,cnn,none,False,False,True,False,False
+Denoising,1,A12,9279755,9.279755,9279755,9.279755,ghm,cnn,none,False,True,True,False,False
+Denoising,1,A13,11419021,11.419021,11419021,11.419021,ghm,cnn,none,True,True,True,False,False
+Denoising,1,A14,11419021,11.419021,11419021,11.419021,ghm,cnn,none,True,True,True,False,False
+Denoising,1,A15,11422421,11.422421,11422421,11.422421,ghm,cnn,none,True,True,True,True,False
+Denoising,1,A4,10644572,10.644572,10644572,10.644572,haar,dual,gated,False,False,False,False,False
